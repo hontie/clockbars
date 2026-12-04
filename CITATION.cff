@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use clockbars in your research, please cite it."
+type: software
+title: clockbars
+authors:
+  - alias: hontie
+version: 1.2.0
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/hontie/clockbars"
+abstract: >-
+  Bars on the market's clock: nine sampling kinds in Polars, provably
+  identical across batch, live, and out-of-core execution, with
+  session-aware construction, external trade signs, and a written contract
+  enforced at 100 percent coverage.
+keywords:
+  - quantitative-finance
+  - market-microstructure
+  - financial-data
+  - polars
+  - order-flow
+related-identifiers:
+  - type: url
+    value: "https://github.com/hontie/clockbars/blob/main/docs/paper.md"
+    description: Accompanying paper
